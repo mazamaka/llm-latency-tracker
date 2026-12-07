@@ -48,6 +48,32 @@ Tools: `get_ai_api_latency` (provider leaderboard per region), `get_provider_lat
 
 **[Inference probes, API access & site generation →](docs/USAGE.md)** · **[Deployment →](deploy/)**
 
+## 🚦 Fail CI on retired AI models
+
+A GitHub Action that fails the build when your code still calls a model that is retired or retires
+soon. The list is every dated retirement in the [deprecation calendar](https://llmlatency.dev/deprecations)
+(OpenAI, Anthropic, Google, Azure OpenAI, Mistral, Cohere), each checked against the provider's own
+notice and published as [retirements.json](https://llmlatency.dev/api/retirements.json).
+
+```yaml
+name: model-retirement-check
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: mazamaka/llm-latency-tracker@v1
+        with:
+          fail-within: 30          # days; -1 = fail only on models that are already retired
+          # provider: openai,anthropic
+          # path: src
+```
+
+Findings appear as annotations on the pull request. Matching is token-exact (`gpt-4o` does not fire on
+`gpt-4o-mini`), `openai/…` and `models/…` prefixes are understood, and lock files, build output and docs
+are skipped. The same check runs locally: `pip install llmlatency && llmlatency check .`
+
 ## 🧪 Contributing
 
 Add a provider, bring a new probe region, or improve the measurement code. See **[CONTRIBUTING.md](CONTRIBUTING.md)** for setup and checks.

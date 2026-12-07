@@ -1,0 +1,32 @@
+name: action-selftest
+
+# Runs the retirement-check action against fixtures: one file that must pass, one that must fail.
+on:
+  push:
+    paths: ["action.yml", ".github/workflows/action-selftest.yml", "tests/action-fixtures/**"]
+  schedule:
+    - cron: "17 6 * * 1"
+  workflow_dispatch:
+
+jobs:
+  selftest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Clean code passes
+        uses: ./
+        with:
+          path: tests/action-fixtures/clean
+      - name: Retired model fails
+        id: retired
+        continue-on-error: true
+        uses: ./
+        with:
+          path: tests/action-fixtures/retired
+          fail-within: "-1"
+      - name: Expect the failure
+        shell: bash
+        run: |
+          if [ "${{ steps.retired.outcome }}" != "failure" ]; then
+            echo "::error::the check did not fail on a retired model"; exit 1
+          fi

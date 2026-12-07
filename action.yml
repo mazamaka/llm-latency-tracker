@@ -1,0 +1,52 @@
+name: "AI model retirement check"
+description: "Fail CI when your code calls an AI model that is retired or retiring soon (OpenAI, Anthropic, Gemini, Azure OpenAI, Mistral, Cohere)."
+author: "llmlatency.dev"
+branding:
+  icon: "alert-triangle"
+  color: "orange"
+
+inputs:
+  path:
+    description: "Files or directories to scan, space-separated."
+    required: false
+    default: "."
+  fail-within:
+    description: "Fail when a model retires within this many days. -1 fails only on models that are already retired."
+    required: false
+    default: "30"
+  provider:
+    description: "Only check these providers, comma-separated (for example: openai,anthropic). Empty checks all."
+    required: false
+    default: ""
+  include-docs:
+    description: "Also scan .md, .rst, .txt and .html files."
+    required: false
+    default: "false"
+  version:
+    description: "Version of the llmlatency package to run."
+    required: false
+    default: "0.2.0"
+
+runs:
+  using: "composite"
+  steps:
+    - name: Install llmlatency
+      shell: bash
+      env:
+        LLML_VERSION: ${{ inputs.version }}
+      run: |
+        python3 -m venv "$RUNNER_TEMP/llmlatency-venv"
+        "$RUNNER_TEMP/llmlatency-venv/bin/python" -m pip install --quiet --disable-pip-version-check "llmlatency==$LLML_VERSION"
+    - name: Check for retired and retiring models
+      shell: bash
+      env:
+        IN_PATH: ${{ inputs.path }}
+        IN_WITHIN: ${{ inputs.fail-within }}
+        IN_PROVIDER: ${{ inputs.provider }}
+        IN_DOCS: ${{ inputs.include-docs }}
+      run: |
+        args=(--format github --fail-within "$IN_WITHIN")
+        if [ -n "$IN_PROVIDER" ]; then args+=(--provider "$IN_PROVIDER"); fi
+        if [ "$IN_DOCS" = "true" ]; then args+=(--include-docs); fi
+        read -ra paths <<< "$IN_PATH"
+        "$RUNNER_TEMP/llmlatency-venv/bin/llmlatency" check "${args[@]}" "${paths[@]}"
