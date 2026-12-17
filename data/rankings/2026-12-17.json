@@ -1,0 +1,433 @@
+{
+ "generated": "2026-12-17T07:46:23Z",
+ "license": "CC-BY-4.0",
+ "method": "distributed edge (DNS→TCP→TLS→TTFB) + inference (TTFT) probes, last 24h",
+ "moved_regions": [
+  {
+   "label": "South America (São Paulo)",
+   "measured_until": "2026-11-08",
+   "page": "https://llmlatency.dev/region/sa-east",
+   "region": "sa-east",
+   "successor": "sa-west"
+  },
+  {
+   "label": "US (Central)",
+   "measured_until": "2026-12-16",
+   "page": "https://llmlatency.dev/region/us-central",
+   "region": "us-central",
+   "successor": null
+  },
+  {
+   "label": "Asia (Tokyo)",
+   "measured_until": "2026-12-16",
+   "page": "https://llmlatency.dev/region/ap-tokyo",
+   "region": "ap-tokyo",
+   "successor": null
+  },
+  {
+   "label": "South America (Santiago)",
+   "measured_until": "2026-12-16",
+   "page": "https://llmlatency.dev/region/sa-west",
+   "region": "sa-west",
+   "successor": null
+  }
+ ],
+ "providers_tracked": 47,
+ "regions": {
+  "eu-hetzner": {
+   "label": "Europe (Germany)",
+   "network": [
+    {
+     "p50_ms": 13,
+     "p95_ms": 14,
+     "provider": "geometric",
+     "rank": 1,
+     "samples": 292,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 16,
+     "p95_ms": 95,
+     "provider": "fireworks",
+     "rank": 2,
+     "samples": 292,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 35,
+     "p95_ms": 98,
+     "provider": "nebius",
+     "rank": 3,
+     "samples": 292,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 69,
+     "p95_ms": 73,
+     "provider": "nscale",
+     "rank": 4,
+     "samples": 292,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 82,
+     "p95_ms": 103,
+     "provider": "google",
+     "rank": 5,
+     "samples": 292,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 87,
+     "p95_ms": 108,
+     "provider": "meta-llama",
+     "rank": 6,
+     "samples": 292,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 98,
+     "p95_ms": 105,
+     "provider": "openrouter",
+     "rank": 7,
+     "samples": 292,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 113,
+     "p95_ms": 389,
+     "provider": "baseten",
+     "rank": 8,
+     "samples": 292,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 121,
+     "p95_ms": 200,
+     "provider": "mistral",
+     "rank": 9,
+     "samples": 292,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 137,
+     "p95_ms": 197,
+     "provider": "cohere",
+     "rank": 10,
+     "samples": 292,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 139,
+     "p95_ms": 406,
+     "provider": "inference-net",
+     "rank": 11,
+     "samples": 292,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 161,
+     "p95_ms": 178,
+     "provider": "typesafe",
+     "rank": 12,
+     "samples": 292,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 172,
+     "p95_ms": 600,
+     "provider": "baichuan",
+     "rank": 13,
+     "samples": 292,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 175,
+     "p95_ms": 326,
+     "provider": "replicate",
+     "rank": 14,
+     "samples": 292,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 180,
+     "p95_ms": 201,
+     "provider": "reka",
+     "rank": 15,
+     "samples": 292,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 181,
+     "p95_ms": 201,
+     "provider": "glm",
+     "rank": 16,
+     "samples": 292,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 181,
+     "p95_ms": 197,
+     "provider": "siliconflow",
+     "rank": 17,
+     "samples": 292,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 190,
+     "p95_ms": 205,
+     "provider": "perplexity",
+     "rank": 18,
+     "samples": 292,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 192,
+     "p95_ms": 207,
+     "provider": "cerebras",
+     "rank": 19,
+     "samples": 292,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 199,
+     "p95_ms": 229,
+     "provider": "xai",
+     "rank": 20,
+     "samples": 292,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 199,
+     "p95_ms": 231,
+     "provider": "anthropic",
+     "rank": 21,
+     "samples": 292,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 199,
+     "p95_ms": 738,
+     "provider": "stepfun",
+     "rank": 22,
+     "samples": 292,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 213,
+     "p95_ms": 249,
+     "provider": "groq",
+     "rank": 23,
+     "samples": 292,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 221,
+     "p95_ms": 284,
+     "provider": "openai",
+     "rank": 24,
+     "samples": 292,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 226,
+     "p95_ms": 302,
+     "provider": "writer",
+     "rank": 25,
+     "samples": 292,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 228,
+     "p95_ms": 254,
+     "provider": "novita",
+     "rank": 26,
+     "samples": 292,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 231,
+     "p95_ms": 284,
+     "provider": "together",
+     "rank": 27,
+     "samples": 292,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 240,
+     "p95_ms": 448,
+     "provider": "kimi",
+     "rank": 28,
+     "samples": 292,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 251,
+     "p95_ms": 752,
+     "provider": "hyperbolic",
+     "rank": 29,
+     "samples": 292,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 254,
+     "p95_ms": 307,
+     "provider": "minimax",
+     "rank": 30,
+     "samples": 292,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 261,
+     "p95_ms": 306,
+     "provider": "sarvam",
+     "rank": 31,
+     "samples": 292,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 263,
+     "p95_ms": 395,
+     "provider": "friendli",
+     "rank": 32,
+     "samples": 292,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 266,
+     "p95_ms": 726,
+     "provider": "iflytek",
+     "rank": 33,
+     "samples": 292,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 289,
+     "p95_ms": 317,
+     "provider": "deepseek",
+     "rank": 34,
+     "samples": 292,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 323,
+     "p95_ms": 454,
+     "provider": "ai21",
+     "rank": 35,
+     "samples": 292,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 328,
+     "p95_ms": 340,
+     "provider": "ernie",
+     "rank": 36,
+     "samples": 292,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 332,
+     "p95_ms": 372,
+     "provider": "sambanova",
+     "rank": 37,
+     "samples": 292,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 341,
+     "p95_ms": 796,
+     "provider": "doubao",
+     "rank": 38,
+     "samples": 292,
+     "uptime_pct": 99
+    },
+    {
+     "p50_ms": 372,
+     "p95_ms": 522,
+     "provider": "qwencloud",
+     "rank": 39,
+     "samples": 292,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 387,
+     "p95_ms": 431,
+     "provider": "qwen",
+     "rank": 40,
+     "samples": 292,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 388,
+     "p95_ms": 1038,
+     "provider": "sensenova",
+     "rank": 41,
+     "samples": 292,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 476,
+     "p95_ms": 629,
+     "provider": "tencent-tokenhub",
+     "rank": 42,
+     "samples": 292,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 520,
+     "p95_ms": 572,
+     "provider": "deepinfra",
+     "rank": 43,
+     "samples": 292,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 522,
+     "p95_ms": 595,
+     "provider": "featherless",
+     "rank": 44,
+     "samples": 292,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 548,
+     "p95_ms": 600,
+     "provider": "upstage",
+     "rank": 45,
+     "samples": 292,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 0,
+     "p95_ms": 0,
+     "provider": "aleph-alpha",
+     "rank": 46,
+     "samples": 292,
+     "uptime_pct": 0
+    }
+   ]
+  }
+ },
+ "shut_down": [
+  {
+   "http_410_since": null,
+   "page": "https://llmlatency.dev/provider/hunyuan",
+   "provider": "hunyuan",
+   "retired_on": "2026-09-30",
+   "source_url": "https://cloud.tencent.com/announce/detail/2287",
+   "state": "retired",
+   "summary": "Retired: Tencent Hunyuan shut this API down on September 30, 2026"
+  },
+  {
+   "http_410_since": "2026-09-15T22:18:52.315219+00:00",
+   "page": "https://llmlatency.dev/provider/yi-01ai",
+   "provider": "yi-01ai",
+   "retired_on": "2026-09-03",
+   "source_url": "https://platform.lingyiwanwu.com/",
+   "state": "retired",
+   "summary": "Retired: 01.AI shut this API down on September 3, 2026"
+  }
+ ],
+ "source": "https://llmlatency.dev",
+ "unit": "milliseconds"
+}

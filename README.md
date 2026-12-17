@@ -89,19 +89,16 @@ Add a provider, bring a new probe region, or improve the measurement code. See *
 
 <!-- DATASET:BEGIN -->
 
-### Daily snapshot — 2026-12-16
+### Daily snapshot — 2026-12-17
 
-Measured latency across **46 AI inference providers** in 4 regions. Method: distributed edge (DNS→TCP→TLS→TTFB) + inference (TTFT) probes, last 24h. License: CC-BY-4.0.
+Measured latency across **47 AI inference providers** in 1 regions. Method: distributed edge (DNS→TCP→TLS→TTFB) + inference (TTFT) probes, last 24h. License: CC-BY-4.0.
 
 | Region | Fastest provider (p50) | p50 | p95 | Uptime |
 |---|---|---|---|---|
-| Asia (Tokyo) | fireworks | 19 ms | 64 ms | 100% |
-| Europe (Germany) | geometric | 13 ms | 15 ms | 100% |
-| South America (Santiago) | openrouter | 56 ms | 90 ms | 100% |
-| US (Central) | fireworks | 30 ms | 78 ms | 100% |
+| Europe (Germany) | geometric | 13 ms | 14 ms | 100% |
 
-- Full dataset: [`data/rankings/2026-12-16.json`](data/rankings/2026-12-16.json) ([latest](data/rankings/latest.json))
-- Citable archive (DOI): [`10.5281/zenodo.24241853`](https://doi.org/10.5281/zenodo.24241853) — daily aggregates, CC-BY-4.0
+- Full dataset: [`data/rankings/2026-12-17.json`](data/rankings/2026-12-17.json) ([latest](data/rankings/latest.json))
+- Citable archive (DOI): [`10.5281/zenodo.25276506`](https://doi.org/10.5281/zenodo.25276506) — daily aggregates, CC-BY-4.0
 - Hugging Face dataset: <https://huggingface.co/datasets/llmlatency/llm-latency-tracker>
 - Kaggle dataset: <https://www.kaggle.com/datasets/llmlatency/llm-latency-tracker>
 - Archived in Software Heritage: [`swh:1:snp:2778cbabd72a70a629ee35fbd5ac536d1ccb7a9a`](https://archive.softwareheritage.org/swh:1:snp:2778cbabd72a70a629ee35fbd5ac536d1ccb7a9a)
@@ -110,7 +107,7 @@ Measured latency across **46 AI inference providers** in 4 regions. Method: dist
 - Machine-readable API: <https://llmlatency.dev/api/rankings.json>
 - Model deprecation calendar: <https://llmlatency.dev/deprecations>
 
-_Snapshot generated 2026-12-16T07:46:52Z — this table is regenerated daily._
+_Snapshot generated 2026-12-17T07:46:23Z — this table is regenerated daily._
 
 <!-- DATASET:END -->
 
