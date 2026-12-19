@@ -89,7 +89,7 @@ Add a provider, bring a new probe region, or improve the measurement code. See *
 
 <!-- DATASET:BEGIN -->
 
-### Daily snapshot — 2026-12-18
+### Daily snapshot — 2026-12-19
 
 Measured latency across **47 AI inference providers** in 1 regions. Method: distributed edge (DNS→TCP→TLS→TTFB) + inference (TTFT) probes, last 24h. License: CC-BY-4.0.
 
@@ -97,7 +97,7 @@ Measured latency across **47 AI inference providers** in 1 regions. Method: dist
 |---|---|---|---|---|
 | Europe (Germany) | geometric | 12 ms | 14 ms | 100% |
 
-- Full dataset: [`data/rankings/2026-12-18.json`](data/rankings/2026-12-18.json) ([latest](data/rankings/latest.json))
+- Full dataset: [`data/rankings/2026-12-19.json`](data/rankings/2026-12-19.json) ([latest](data/rankings/latest.json))
 - Citable archive (DOI): [`10.5281/zenodo.25276506`](https://doi.org/10.5281/zenodo.25276506) — daily aggregates, CC-BY-4.0
 - Hugging Face dataset: <https://huggingface.co/datasets/llmlatency/llm-latency-tracker>
 - Kaggle dataset: <https://www.kaggle.com/datasets/llmlatency/llm-latency-tracker>
@@ -107,7 +107,7 @@ Measured latency across **47 AI inference providers** in 1 regions. Method: dist
 - Machine-readable API: <https://llmlatency.dev/api/rankings.json>
 - Model deprecation calendar: <https://llmlatency.dev/deprecations>
 
-_Snapshot generated 2026-12-18T07:46:26Z — this table is regenerated daily._
+_Snapshot generated 2026-12-19T07:46:17Z — this table is regenerated daily._
 
 <!-- DATASET:END -->
 
