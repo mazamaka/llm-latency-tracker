@@ -76,6 +76,21 @@ REGION=local python3 run.py
 python3 aggregate.py --region local --type inference
 ```
 
+**Opt-in gateway probes**
+
+Use `python3 run.py --only cheaper-inference freeai` to measure both gateways, or
+pass either name alone. Neither runs in the default cycle. Without keys the
+models endpoints can return HTTP 401, which still measures edge response time.
+
+With `httpx` installed, each matching key enables a streaming inference probe:
+
+- [Cheaper Inference](https://www.cheaperinference.com/docs) uses
+  `CHEAPER_INFERENCE_API_KEY` and `deepseek-v4.1-flash-1214`. Each probe can
+  incur a charge against the prepaid balance.
+- [FreeAI](https://www.freeai.com/docs) uses `FREEAI_API_KEY` and
+  `auto/chat:free`. The backend can vary by request, so compare results as
+  measurements of the Auto route. The probe sends only the fixed `ping` message.
+
 **Build the site locally:**
 
 ```bash
