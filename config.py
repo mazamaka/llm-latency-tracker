@@ -107,6 +107,16 @@ PROVIDERS: list[Provider] = [
     Provider("sensenova", "api.sensenova.cn", "/v1/models"),
 ]
 
+# Only probe these gateways when named via --only. Existing scheduled runs may
+# already have these keys in their environment for unrelated applications.
+OPT_IN_PROVIDERS = [
+    Provider("cheaper-inference", "api.cheaperinference.com", "/v1/models",
+             "https://api.cheaperinference.com/v1/chat/completions",
+             "deepseek-v4.1-flash-1214", "CHEAPER_INFERENCE_API_KEY"),
+    Provider("freeai", "www.freeai.com", "/api/v1/models",
+             "https://www.freeai.com/api/v1/chat/completions", "auto/chat:free", "FREEAI_API_KEY"),
+]
+
 # Region this probe runs from (each VPS sets its own). local — for debugging.
 REGION: str = os.environ.get("REGION", "local")
 
@@ -122,8 +132,8 @@ RETENTION_DAYS: int = int(os.environ.get("RETENTION_DAYS", "90"))
 
 
 def providers_by_name(names: list[str] | None = None) -> list[Provider]:
-    """Filter the registry by names (None → all)."""
+    """Select providers by name or return the default probe set."""
     if not names:
         return PROVIDERS
     wanted = {n.lower() for n in names}
-    return [p for p in PROVIDERS if p.name in wanted]
+    return [p for p in PROVIDERS + OPT_IN_PROVIDERS if p.name in wanted]
