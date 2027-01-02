@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T07:46:20Z",
+ "generated": "2027-01-02T07:46:18Z",
  "license": "CC-BY-4.0",
  "method": "distributed edge (DNS→TCP→TLS→TTFB) + inference (TTFT) probes, last 24h",
  "moved_regions": [
@@ -38,19 +38,19 @@
    "label": "Europe (Germany)",
    "network": [
     {
-     "p50_ms": 24,
+     "p50_ms": 14,
      "p95_ms": 103,
      "provider": "geometric",
      "rank": 1,
-     "samples": 289,
+     "samples": 288,
      "uptime_pct": 100
     },
     {
-     "p50_ms": 83,
+     "p50_ms": 82,
      "p95_ms": 103,
      "provider": "edenai",
      "rank": 2,
-     "samples": 177,
+     "samples": 288,
      "uptime_pct": 100
     },
     {
@@ -58,359 +58,359 @@
      "p95_ms": 399,
      "provider": "fireworks",
      "rank": 3,
-     "samples": 289,
+     "samples": 288,
      "uptime_pct": 100
     },
     {
      "p50_ms": 98,
-     "p95_ms": 206,
+     "p95_ms": 297,
      "provider": "google",
      "rank": 4,
-     "samples": 289,
-     "uptime_pct": 100
-    },
-    {
-     "p50_ms": 99,
-     "p95_ms": 303,
-     "provider": "meta-llama",
-     "rank": 5,
-     "samples": 289,
-     "uptime_pct": 100
-    },
-    {
-     "p50_ms": 99,
-     "p95_ms": 301,
-     "provider": "nebius",
-     "rank": 6,
-     "samples": 289,
-     "uptime_pct": 100
-    },
-    {
-     "p50_ms": 99,
-     "p95_ms": 301,
-     "provider": "openrouter",
-     "rank": 7,
-     "samples": 289,
+     "samples": 288,
      "uptime_pct": 100
     },
     {
      "p50_ms": 99,
      "p95_ms": 300,
-     "provider": "baseten",
-     "rank": 8,
-     "samples": 289,
+     "provider": "nscale",
+     "rank": 5,
+     "samples": 288,
      "uptime_pct": 100
     },
     {
      "p50_ms": 99,
-     "p95_ms": 205,
-     "provider": "nscale",
-     "rank": 9,
-     "samples": 289,
+     "p95_ms": 297,
+     "provider": "openrouter",
+     "rank": 6,
+     "samples": 288,
      "uptime_pct": 100
     },
     {
-     "p50_ms": 191,
-     "p95_ms": 297,
-     "provider": "typesafe",
-     "rank": 10,
-     "samples": 289,
+     "p50_ms": 99,
+     "p95_ms": 301,
+     "provider": "baseten",
+     "rank": 7,
+     "samples": 288,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 100,
+     "p95_ms": 303,
+     "provider": "nebius",
+     "rank": 8,
+     "samples": 288,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 100,
+     "p95_ms": 390,
+     "provider": "meta-llama",
+     "rank": 9,
+     "samples": 288,
      "uptime_pct": 100
     },
     {
      "p50_ms": 196,
-     "p95_ms": 220,
-     "provider": "wafer",
-     "rank": 11,
-     "samples": 289,
+     "p95_ms": 300,
+     "provider": "typesafe",
+     "rank": 10,
+     "samples": 288,
      "uptime_pct": 100
     },
     {
      "p50_ms": 198,
-     "p95_ms": 598,
-     "provider": "baichuan",
-     "rank": 12,
-     "samples": 289,
-     "uptime_pct": 99
+     "p95_ms": 215,
+     "provider": "wafer",
+     "rank": 11,
+     "samples": 288,
+     "uptime_pct": 100
     },
     {
-     "p50_ms": 198,
-     "p95_ms": 401,
+     "p50_ms": 199,
+     "p95_ms": 397,
      "provider": "mistral",
+     "rank": 12,
+     "samples": 288,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 199,
+     "p95_ms": 620,
+     "provider": "baichuan",
      "rank": 13,
-     "samples": 289,
+     "samples": 288,
      "uptime_pct": 100
     },
     {
      "p50_ms": 200,
-     "p95_ms": 404,
+     "p95_ms": 408,
      "provider": "reka",
      "rank": 14,
-     "samples": 289,
+     "samples": 288,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 200,
+     "p95_ms": 500,
+     "provider": "cohere",
+     "rank": 15,
+     "samples": 288,
      "uptime_pct": 100
     },
     {
      "p50_ms": 200,
      "p95_ms": 402,
-     "provider": "replicate",
-     "rank": 15,
-     "samples": 289,
-     "uptime_pct": 100
-    },
-    {
-     "p50_ms": 200,
-     "p95_ms": 498,
      "provider": "glm",
      "rank": 16,
-     "samples": 289,
+     "samples": 288,
      "uptime_pct": 100
     },
     {
      "p50_ms": 200,
-     "p95_ms": 495,
-     "provider": "siliconflow",
+     "p95_ms": 500,
+     "provider": "cerebras",
      "rank": 17,
-     "samples": 289,
+     "samples": 288,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 200,
+     "p95_ms": 406,
+     "provider": "replicate",
+     "rank": 18,
+     "samples": 288,
      "uptime_pct": 100
     },
     {
      "p50_ms": 201,
-     "p95_ms": 495,
-     "provider": "cerebras",
-     "rank": 18,
-     "samples": 289,
+     "p95_ms": 402,
+     "provider": "siliconflow",
+     "rank": 19,
+     "samples": 288,
      "uptime_pct": 100
     },
     {
      "p50_ms": 201,
      "p95_ms": 403,
-     "provider": "cohere",
-     "rank": 19,
-     "samples": 289,
-     "uptime_pct": 100
-    },
-    {
-     "p50_ms": 201,
-     "p95_ms": 497,
-     "provider": "perplexity",
-     "rank": 20,
-     "samples": 289,
-     "uptime_pct": 100
-    },
-    {
-     "p50_ms": 201,
-     "p95_ms": 781,
-     "provider": "stepfun",
-     "rank": 21,
-     "samples": 289,
-     "uptime_pct": 100
-    },
-    {
-     "p50_ms": 201,
-     "p95_ms": 408,
-     "provider": "xai",
-     "rank": 22,
-     "samples": 289,
-     "uptime_pct": 100
-    },
-    {
-     "p50_ms": 202,
-     "p95_ms": 480,
      "provider": "anthropic",
-     "rank": 23,
-     "samples": 289,
+     "rank": 20,
+     "samples": 288,
      "uptime_pct": 100
     },
     {
-     "p50_ms": 297,
-     "p95_ms": 404,
+     "p50_ms": 201,
+     "p95_ms": 402,
+     "provider": "xai",
+     "rank": 21,
+     "samples": 288,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 201,
+     "p95_ms": 399,
+     "provider": "perplexity",
+     "rank": 22,
+     "samples": 288,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 203,
+     "p95_ms": 767,
+     "provider": "stepfun",
+     "rank": 23,
+     "samples": 288,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 296,
+     "p95_ms": 406,
      "provider": "sarvam",
      "rank": 24,
-     "samples": 289,
+     "samples": 288,
      "uptime_pct": 100
     },
     {
      "p50_ms": 297,
-     "p95_ms": 502,
+     "p95_ms": 501,
      "provider": "openai",
      "rank": 25,
-     "samples": 289,
+     "samples": 288,
      "uptime_pct": 100
     },
     {
-     "p50_ms": 299,
-     "p95_ms": 499,
-     "provider": "friendli",
-     "rank": 26,
-     "samples": 289,
-     "uptime_pct": 100
-    },
-    {
-     "p50_ms": 299,
-     "p95_ms": 499,
+     "p50_ms": 298,
+     "p95_ms": 498,
      "provider": "writer",
-     "rank": 27,
-     "samples": 289,
+     "rank": 26,
+     "samples": 288,
      "uptime_pct": 100
     },
     {
      "p50_ms": 299,
-     "p95_ms": 595,
-     "provider": "groq",
-     "rank": 28,
-     "samples": 289,
-     "uptime_pct": 100
-    },
-    {
-     "p50_ms": 299,
-     "p95_ms": 600,
-     "provider": "together",
-     "rank": 29,
-     "samples": 289,
-     "uptime_pct": 100
-    },
-    {
-     "p50_ms": 299,
-     "p95_ms": 600,
+     "p95_ms": 598,
      "provider": "novita",
-     "rank": 30,
-     "samples": 289,
+     "rank": 27,
+     "samples": 288,
      "uptime_pct": 100
     },
     {
-     "p50_ms": 300,
-     "p95_ms": 774,
-     "provider": "iflytek",
-     "rank": 31,
-     "samples": 289,
+     "p50_ms": 299,
+     "p95_ms": 598,
+     "provider": "kimi",
+     "rank": 28,
+     "samples": 288,
      "uptime_pct": 100
     },
     {
-     "p50_ms": 300,
+     "p50_ms": 299,
      "p95_ms": 501,
+     "provider": "groq",
+     "rank": 29,
+     "samples": 288,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 299,
+     "p95_ms": 501,
+     "provider": "friendli",
+     "rank": 30,
+     "samples": 288,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 299,
+     "p95_ms": 532,
+     "provider": "together",
+     "rank": 31,
+     "samples": 288,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 300,
+     "p95_ms": 504,
      "provider": "inference-net",
      "rank": 32,
-     "samples": 289,
+     "samples": 288,
      "uptime_pct": 100
     },
     {
      "p50_ms": 300,
-     "p95_ms": 596,
+     "p95_ms": 599,
      "provider": "deepseek",
      "rank": 33,
-     "samples": 289,
+     "samples": 288,
      "uptime_pct": 100
     },
     {
      "p50_ms": 301,
-     "p95_ms": 677,
-     "provider": "kimi",
+     "p95_ms": 768,
+     "provider": "iflytek",
      "rank": 34,
-     "samples": 289,
+     "samples": 288,
      "uptime_pct": 100
     },
     {
-     "p50_ms": 311,
-     "p95_ms": 599,
+     "p50_ms": 304,
+     "p95_ms": 603,
      "provider": "minimax",
      "rank": 35,
-     "samples": 289,
+     "samples": 288,
      "uptime_pct": 100
     },
     {
-     "p50_ms": 328,
-     "p95_ms": 340,
+     "p50_ms": 327,
+     "p95_ms": 342,
      "provider": "ernie",
      "rank": 36,
-     "samples": 289,
+     "samples": 288,
      "uptime_pct": 100
     },
     {
-     "p50_ms": 348,
-     "p95_ms": 806,
+     "p50_ms": 352,
+     "p95_ms": 803,
      "provider": "doubao",
      "rank": 37,
-     "samples": 289,
+     "samples": 288,
      "uptime_pct": 100
     },
     {
      "p50_ms": 396,
-     "p95_ms": 1033,
+     "p95_ms": 1050,
      "provider": "sensenova",
      "rank": 38,
-     "samples": 289,
-     "uptime_pct": 99
+     "samples": 288,
+     "uptime_pct": 98
+    },
+    {
+     "p50_ms": 398,
+     "p95_ms": 903,
+     "provider": "hyperbolic",
+     "rank": 39,
+     "samples": 288,
+     "uptime_pct": 100
+    },
+    {
+     "p50_ms": 398,
+     "p95_ms": 599,
+     "provider": "sambanova",
+     "rank": 40,
+     "samples": 288,
+     "uptime_pct": 100
     },
     {
      "p50_ms": 398,
      "p95_ms": 600,
-     "provider": "sambanova",
-     "rank": 39,
-     "samples": 289,
+     "provider": "qwencloud",
+     "rank": 41,
+     "samples": 288,
      "uptime_pct": 100
     },
     {
      "p50_ms": 399,
-     "p95_ms": 901,
-     "provider": "hyperbolic",
-     "rank": 40,
-     "samples": 289,
+     "p95_ms": 601,
+     "provider": "qwen",
+     "rank": 42,
+     "samples": 288,
      "uptime_pct": 100
     },
     {
      "p50_ms": 400,
      "p95_ms": 697,
      "provider": "ai21",
-     "rank": 41,
-     "samples": 289,
-     "uptime_pct": 100
-    },
-    {
-     "p50_ms": 400,
-     "p95_ms": 696,
-     "provider": "qwencloud",
-     "rank": 42,
-     "samples": 289,
-     "uptime_pct": 100
-    },
-    {
-     "p50_ms": 400,
-     "p95_ms": 699,
-     "provider": "qwen",
      "rank": 43,
-     "samples": 289,
+     "samples": 288,
      "uptime_pct": 100
     },
     {
-     "p50_ms": 469,
-     "p95_ms": 648,
+     "p50_ms": 461,
+     "p95_ms": 651,
      "provider": "tencent-tokenhub",
      "rank": 44,
-     "samples": 289,
+     "samples": 288,
      "uptime_pct": 100
     },
     {
      "p50_ms": 500,
-     "p95_ms": 800,
+     "p95_ms": 797,
      "provider": "deepinfra",
      "rank": 45,
-     "samples": 289,
+     "samples": 288,
      "uptime_pct": 100
     },
     {
      "p50_ms": 596,
-     "p95_ms": 700,
+     "p95_ms": 704,
      "provider": "upstage",
      "rank": 46,
-     "samples": 289,
+     "samples": 288,
      "uptime_pct": 100
     },
     {
-     "p50_ms": 599,
-     "p95_ms": 900,
+     "p50_ms": 598,
+     "p95_ms": 802,
      "provider": "featherless",
      "rank": 47,
-     "samples": 289,
+     "samples": 288,
      "uptime_pct": 100
     },
     {
@@ -418,7 +418,7 @@
      "p95_ms": 0,
      "provider": "aleph-alpha",
      "rank": 48,
-     "samples": 289,
+     "samples": 288,
      "uptime_pct": 0
     }
    ]
@@ -435,7 +435,7 @@
    "summary": "Retired: Tencent Hunyuan shut this API down on September 30, 2026"
   },
   {
-   "http_410_since": "2026-10-02T00:51:48.373929+00:00",
+   "http_410_since": "2026-10-03T17:05:06.238459+00:00",
    "page": "https://llmlatency.dev/provider/yi-01ai",
    "provider": "yi-01ai",
    "retired_on": "2026-09-03",
